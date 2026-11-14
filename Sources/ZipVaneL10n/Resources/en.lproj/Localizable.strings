@@ -14,7 +14,6 @@
 "置顶" = "Pin";
 "取消置顶" = "Unpin";
 "复制" = "Copy";
-"复制副本" = "Duplicate";
 "剪切" = "Cut";
 "压缩" = "Compress";
 "解压缩" = "Extract";
@@ -49,7 +48,6 @@
 /* 排序 / 视图 */
 "默认" = "Default";
 "日期" = "Date";
-"时间" = "Date";
 "类型" = "Kind";
 "列表" = "List";
 "网格" = "Grid";
@@ -72,8 +70,6 @@
 "照片编码失败" = "Failed to encode photo";
 "这个压缩包里没有可解压的条目" = "This archive has no extractable entries";
 "未知错误" = "Unknown error";
-"用户条款" = "Terms of Use";
-"隐私协议" = "Privacy Policy";
 "正在处理…" = "Working…";
 "正在读取压缩包…" = "Reading archive…";
 "未知文件" = "Unknown file";
@@ -227,7 +223,6 @@
 "校验完整性（CRC）" = "Verify Integrity (CRC)";
 "自动生成目录" = "Auto-Create Folder";
 "默认视图" = "Default View";
-"默认视图决定首页以列表还是网格呈现；隐藏文件以「.」开头。" = "Sets whether the Files tab opens as a list or a grid. Hidden files start with “.”.";
 "存储" = "Storage";
 "已导入" = "Imported";
 "%lld 个压缩包" = "%lld archives";
@@ -239,7 +234,6 @@
 "只清空「解压结果」这一处，解压到其它文件夹的文件会保留。" = "Only the “Extracted” folder is cleared; files extracted into other folders are kept.";
 "已清空 %lld 个文件夹" = "Cleared %lld folders";
 "格式支持" = "Format Support";
-"ZIP / TAR / GZIP / BZIP2 / XZ / ZSTD / LZ4 / 7Z 全部由纯 Swift 引擎解压，含 x86 / ARM / ARMThumb / PowerPC / SPARC / ARM64 的 BCJ 滤波。RAR（含 RAR4 / RAR5、压缩与加密条目）由官方 UnRAR 引擎完整支持。" = "ZIP / TAR / GZIP / BZIP2 / XZ / ZSTD / LZ4 / 7Z are extracted by a pure-Swift engine, including BCJ filters for x86 / ARM / ARMThumb / PowerPC / SPARC / ARM64. RAR (RAR4 / RAR5, compressed and encrypted entries) is fully supported by the official UnRAR engine.";
 "关于" = "About";
 "版本" = "Version";
 "隐私政策" = "Privacy Policy";
@@ -281,7 +275,6 @@
 "隐藏文件" = "Hidden";
 
 /* 预览 */
-"分享文件" = "Share File";
 "从 %@ 提取的文本" = "Text extracted from %@";
 
 /* 语言 */
@@ -299,7 +292,6 @@
 "已忽略无法读取的文件：%@" = "Unreadable files were skipped: %@";
 "「%@」无法读取：%@" = "\"%@\" can't be read: %@";
 
-"保存到相册" = "Save to Photos";
 "已保存到照片" = "Saved to Photos";
 "图片读取失败" = "Could not read the image";
 
@@ -321,7 +313,6 @@
 "鲜艳" = "Vivid";
 "褪色" = "Fade";
 "怀旧" = "Vintage";
-"编辑" = "Edit";
 "自由" = "Free";
 "删除文件「%@」？" = "Delete “%@”?";
 "删除后无法恢复。" = "This cannot be undone.";
@@ -376,7 +367,6 @@
 "解压后的内容为空" = "Extracted content is empty";
 
 "GZIP 文件太小" = "GZIP file too small";
-"无法读取 GZIP 头" = "Could not read GZIP header";
 "GZIP 标识不正确" = "Incorrect GZIP signature";
 "GZIP 头损坏" = "Corrupted GZIP header";
 "LZMA 属性为空" = "LZMA properties are empty";
@@ -579,7 +569,6 @@
 "ZSTD Huffman 头缺失" = "ZSTD Huffman header missing";
 "ZSTD Huffman 数据缺失" = "ZSTD Huffman data missing";
 "ZSTD Huffman 权重长度非法" = "Illegal ZSTD Huffman weight length";
-"ZSTD Huffman 权重长度越界" = "ZSTD Huffman weight length out of range";
 "ZSTD Huffman 权重数量异常" = "Abnormal ZSTD Huffman weight count";
 "ZSTD Huffman 权重非法" = "Illegal ZSTD Huffman weight";
 "ZSTD Huffman 权重和不完整" = "ZSTD Huffman weight sum incomplete";
@@ -679,7 +668,6 @@
 "TAR 条目数量异常" = "Abnormal TAR entry count";
 "不是有效的 TAR 文件" = "Not a valid TAR file";
 "\n\n… 文件较大，仅显示前 %lld KB" = "\n\n… File is large; showing first %lld KB";
-"%@ 包" = "%@ archive";
 
 /* 压缩方式三档 */
 "标准" = "Standard";

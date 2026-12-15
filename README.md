@@ -1,5 +1,7 @@
 # ZipVaneL10n
 
+[![CI](https://github.com/Fyp111/ZipVaneL10n/actions/workflows/ci.yml/badge.svg)](https://github.com/Fyp111/ZipVaneL10n/actions/workflows/ci.yml)
+
 可移植的多语言运行时：内置 8 种语言字符串表、语言选择组件和即时切换能力。
 
 字符串键直接使用源文案；查不到翻译时回退到原键，适合逐步接入本地化。
